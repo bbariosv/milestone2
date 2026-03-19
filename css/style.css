@@ -1,0 +1,30 @@
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    padding: 20px;
+}
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+nav a:hover {
+    color: #007BFF;
+}
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#results div {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+#results img {
+    max-width: 100px;
+    height: auto;
+}
